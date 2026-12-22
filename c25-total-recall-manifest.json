@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/sycl",
+  "stack": [
+    ".sh(4)",
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 sycl | Constellation-25",
+  "file_count": 23,
+  "gh_pages_url": "https://faceprintpay.github.io/sycl/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/examples/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/docs/backend/SYCL.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/examples/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/examples/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/examples/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/llamacpp/docs/backend/SYCL.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/llamacpp/examples/sycl/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/sycl/README.md"
+  ],
+  "synced_at": "2026-12-21T21:25:50.578090"
+}
