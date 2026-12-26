@@ -1,46 +1,13 @@
-# llama.cpp/example/sycl
+# sycl
 
-This example program provides the tools for llama.cpp for SYCL on Intel GPU.
+sycl — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 23 tracked modules with RPA + NLP build automation.
 
-## Tool
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-|Tool Name| Function|Status|
-|-|-|-|
-|llama-ls-sycl-device| List all SYCL devices with ID, compute capability, max work group size, etc.|Support|
-
-### llama-ls-sycl-device
-
-List all SYCL devices with ID, compute capability, max work group size, etc.
-
-1. Build the llama.cpp for SYCL for the specified target *(using GGML_SYCL_TARGET)*.
-
-2. Enable oneAPI running environment *(if GGML_SYCL_TARGET is set to INTEL -default-)*
-
-```
-source /opt/intel/oneapi/setvars.sh
-```
-
-3. Execute
-
-```
-./build/bin/llama-ls-sycl-device
-```
-
-Check the ID in startup log, like:
-
-```
-found 2 SYCL devices:
-|  |                   |                                       |       |Max    |        |Max  |Global |                     |
-|  |                   |                                       |       |compute|Max work|sub  |mem    |                     |
-|ID|        Device Type|                                   Name|Version|units  |group   |group|size   |       Driver version|
-|--|-------------------|---------------------------------------|-------|-------|--------|-----|-------|---------------------|
-| 0| [level_zero:gpu:0]|                Intel Arc A770 Graphics|    1.3|    512|    1024|   32| 16225M|            1.3.29138|
-| 1| [level_zero:gpu:1]|                 Intel UHD Graphics 750|    1.3|     32|     512|   32| 62631M|            1.3.29138|
-
-```
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
